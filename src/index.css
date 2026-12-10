@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: <html class="dark"> turns on every dark: variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-300: #a8d95a;
+  --color-brand-500: #4f7f3a;
+  --color-brand-600: #3f6a2e;
+  --color-brand-700: #2d5a27;
+  --color-brand-900: #1f3d1b;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
