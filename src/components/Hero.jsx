@@ -1,8 +1,9 @@
 import { ArrowRight } from 'lucide-react'
 import SocialLinks from './SocialLinks'
+import profileImg from '../assets/profile.jpg'
 
 export default function Hero({ profile }) {
-  const { name, role, tagline, initials, location, socials } = profile
+  const { name, role, tagline, location, socials } = profile
 
   return (
     <section id="home" className="scroll-mt-20 bg-linear-to-b from-brand-700/10 to-transparent px-4 py-20 sm:py-28 dark:from-brand-300/10">
@@ -26,12 +27,11 @@ export default function Hero({ profile }) {
           <div className="mt-8"><SocialLinks socials={socials} /></div>
         </div>
 
-        <div
-          className="mx-auto grid size-40 place-items-center rounded-full bg-linear-to-br from-brand-500 to-brand-900 text-5xl font-extrabold text-white shadow-xl ring-4 ring-brand-700/20 sm:size-56 sm:text-7xl dark:ring-brand-300/30"
-          aria-hidden="true"
-        >
-          {initials}
-        </div>
+        <img
+          src={profileImg}
+          alt={`Portrait of ${name}`}
+          className="mx-auto size-40 rounded-full object-cover shadow-xl ring-4 ring-brand-700/20 sm:size-56 dark:ring-brand-300/30"
+        />
       </div>
     </section>
   )
