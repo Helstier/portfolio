@@ -1,6 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import SocialLinks from './SocialLinks'
-import profileImg from '../assets/profile.jpg'
+import profileImg from '../assets/profile.png'
 
 export default function Hero({ profile }) {
   const { name, role, tagline, location, socials } = profile
